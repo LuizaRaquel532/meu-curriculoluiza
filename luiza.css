@@ -1,0 +1,230 @@
+
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eef3f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #26364d;
+}
+
+.curriculo {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.10);
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background: #153b70;
+    color: white;
+    padding: 45px 55px;
+}
+
+.foto {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    background: #f5c928;
+    color: #153b70;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0 auto 25px;
+    border: 5px solid white;
+}
+
+.cabecalho h1 {
+    font-size: 29px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.profissao {
+    color: #f5d54d;
+    font-size: 19px;
+}
+
+.linha {
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+    margin: 35px 0;
+}
+
+/* DADOS */
+.dados h2,
+.competencias h2 {
+    color: #f5d54d;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.dados p {
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+.dados a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.dados a:hover {
+    color: #f5d54d;
+}
+
+/* HABILIDADES */
+.competencias {
+    margin-top: 40px;
+}
+
+.habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.habilidades span {
+    background: #28558b;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.atualizado {
+    color: #b9c9dc;
+    margin-top: 55px;
+    margin-bottom: 0;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    padding: 45px 55px;
+}
+
+.conteudo section {
+    margin-bottom: 38px;
+}
+
+.conteudo h2 {
+    font-size: 23px;
+    font-weight: bold;
+    color: #153b70;
+    border-bottom: 3px solid #f5c928;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.conteudo p {
+    color: #626b78;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.item {
+    margin-bottom: 25px;
+}
+
+.item h3 {
+    font-size: 19px;
+    font-weight: bold;
+    color: #26364d;
+}
+
+.instituicao {
+    color: #68778a !important;
+}
+
+.titulo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.status {
+    background: #f5c928;
+    color: #153b70;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* LISTA */
+.conteudo ul {
+    padding-left: 25px;
+}
+
+.conteudo li {
+    color: #626b78;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    border-top: 1px solid #e4e8ee;
+    padding-top: 25px;
+}
+
+footer p {
+    font-size: 14px !important;
+    margin-bottom: 5px;
+    color: #153b70 !important;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0;
+        margin: 0 !important;
+    }
+
+    .curriculo {
+        border-radius: 0;
+    }
+
+    .cabecalho {
+        padding: 35px 25px;
+    }
+
+    .cabecalho h1 {
+        font-size: 24px;
+    }
+
+    .profissao {
+        font-size: 16px;
+    }
+
+    .conteudo {
+        padding: 35px 25px;
+    }
+
+    .conteudo h2 {
+        font-size: 20px;
+    }
+
+    .conteudo p,
+    .conteudo li {
+        font-size: 15px;
+    }
+
+    .titulo-item {
+        align-items: flex-start;
+    }
+}
